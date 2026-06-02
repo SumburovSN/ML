@@ -1,6 +1,4 @@
-import base_stat as bs
-import base_correlation as bc
-import demand_supply as ds
+from Graphics import demand_supply as ds, base_correlation as bc
 
 if __name__ == '__main__':
     # bs.speed_stat()
